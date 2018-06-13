@@ -1,3 +1,5 @@
+Team: 11-1  
+
 Name: Sneha Mishra  
 Class ID: 21  
 Email: smccr@mail.umkc.edu  
@@ -9,7 +11,7 @@ Class ID: 17
 Email: cjlth5@mail.umkc.edu  
 Professor: YugYung Lee  
 [GitHub](https://github.com/camlecuyer/CS5551_11-1_LabAssignments/wiki/Lab-3)  
-Team: 11-1
+
 
 # Objective  
 ### Create android application with the following features:  
